@@ -1,5 +1,5 @@
 # CodeSensei 🧑‍💻  
-### AI‑Powered Code Review & Explanation Tool (Streamlit + Gemini)
+### AI‑Powered Code Review & Explanation Tool (Streamlit + Gemini 3.0)
 
 ---
 
